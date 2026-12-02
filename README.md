@@ -5,7 +5,7 @@ Static site for Common Ground (coworking), the Common Ground Podcast Studio, and
 ## Pages
 
 - `index.html`: home page with three tiles (Cowork, Podcast, Community)
-- `cowork.html`, `memberships.html`, `podcast.html`, `community.html`, `spotlight.html` (CG Spotlight member show)
+- `cowork.html`, `memberships.html`, `podcast.html`, `community.html`
 - `site.css` and `site.js`: shared styles and animations used by every page
 
 ## Notes

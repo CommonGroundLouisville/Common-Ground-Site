@@ -89,7 +89,8 @@
   // url: null shows a "Reach out to us" email button until a checkout link exists.
   var STORE = 'https://commongroundky.nexudus.site/en/store?product_id='; // Nexudus store products
   var TOUR = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3lrOQ2x_zp0duYf03Wbk9lnb35sqgY8bSXdhOOogKYwSFaO0CLp2aWV935guRgVqcSIPBCiN97';
-  var BOOK = 'mailto:info@ourcommonground.co?subject=Podcast%20recording%20session'; // podcast sessions are set up by email for now
+  var BOOK = 'mailto:info@ourcommonground.co?subject=Podcast%20recording%20session'; // general podcast questions; the three plans book through Nexudus (NEX)
+  var NEX = 'https://commongroundky.nexudus.site//bookings/search?resource_id='; // Nexudus podcast booking resources
   var EMAIL = { cg: 'info@ourcommonground.co', pod: 'team@louisvillepodcast.studio' };
   var TIERS = {
     'side-hustle':  { name: 'Side Hustle', price: '$299', per: '/mo', inc: '8 coworking days a month', url: 'https://commongroundky.nexudus.site/en/signup/priceplan/bf40c70f-5dab-4fa0-ae33-6823c86f95a2' },
@@ -100,9 +101,9 @@
     'room-small':   { name: 'Small Conference Room', price: '$50', per: '/hour', inc: 'For non-members, by availability', url: STORE + '1415276742', cta: 'Book' },
     'room-large':   { name: 'Large Conference Room', price: '$75', per: '/hour', inc: 'For non-members, by availability', url: STORE + '1415276647', cta: 'Book' },
     'event':        { name: 'Event inquiry', price: 'Ask', per: '', inc: 'Tell us your date and headcount', url: 'mailto:info@ourcommonground.co?subject=Event%20inquiry', cta: 'Ask us' },
-    'pod-standard': { name: 'Standard recording', price: '$249', per: '/hour', inc: 'Raw recording, no editing', url: BOOK, cta: "Let's get you set up!" },
-    'pod-basic':    { name: 'Basic Editing', price: '$299', per: '/hour', inc: 'Recording plus a clean edit', url: BOOK, cta: "Let's get you set up!" },
-    'pod-premium':  { name: 'Premium Editing', price: '$349', per: '/hour', inc: 'Edit plus a custom intro', url: BOOK, cta: "Let's get you set up!" }
+    'pod-standard': { name: 'Standard recording', price: '$249', per: '/hour', inc: 'Raw recording, no editing', url: NEX + '1415382697', cta: 'Book now' },
+    'pod-basic':    { name: 'Basic Editing', price: '$299', per: '/hour', inc: 'Recording plus a clean edit', url: NEX + '1415430968', cta: 'Book now' },
+    'pod-premium':  { name: 'Premium Editing', price: '$349', per: '/hour', inc: 'Edit plus a custom intro', url: NEX + '1415431170', cta: 'Book now' }
   };
   var OFFERS = {
     'open-coworking':  { lead: 'Grab any open seat. Every membership includes it.', tiers: ['side-hustle', 'daily-grind', 'day-pass', 'day-pack'] },
